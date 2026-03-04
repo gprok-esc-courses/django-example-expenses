@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Expenses</h1>
+    <div>
+        <a href="/add/expense">Add expense</a>
+    </div>
+
+    <div>
+        {% for e in expenses %}
+            <p>{{ e.category.name }} - {{ e.name }}: ${{ e.amount }}</p>
+        {% endfor %}
+    </div>
+</body>
+</html>
